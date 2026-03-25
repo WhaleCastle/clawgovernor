@@ -1,0 +1,49 @@
+{
+  "name": "@clawgovernor/policy-core",
+  "version": "0.1.0-alpha.1",
+  "type": "module",
+  "description": "API governance policy engine for OpenClaw — redaction, rate limiting, audit logging",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clawgovernor/clawgovernor",
+    "directory": "packages/policy-core"
+  },
+  "homepage": "https://github.com/clawgovernor/clawgovernor",
+  "keywords": ["openclaw", "policy", "governance", "redaction", "rate-limiting", "audit"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  },
+  "peerDependencies": {
+    "better-sqlite3": ">=11.0.0"
+  },
+  "peerDependenciesMeta": {
+    "better-sqlite3": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "@clawgovernor/openclaw-templates",
+  "version": "0.1.0-alpha.1",
+  "type": "module",
+  "description": "OpenClaw plugin template renderers for ClawGovernor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clawgovernor/clawgovernor",
+    "directory": "packages/openclaw-templates"
+  },
+  "homepage": "https://github.com/clawgovernor/clawgovernor",
+  "keywords": ["openclaw", "templates", "plugin", "governance"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}

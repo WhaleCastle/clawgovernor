@@ -1,0 +1,19 @@
+{
+  "name": "clawgovernor",
+  "private": true,
+  "description": "API governance for trusted OpenClaw gateways",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clawgovernor/clawgovernor"
+  },
+  "homepage": "https://github.com/clawgovernor/clawgovernor",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r exec rm -rf dist"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

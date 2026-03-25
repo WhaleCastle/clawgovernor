@@ -1,0 +1,265 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="ClawGovernor | Enterprise Governance for OpenClaw">
+	<nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100 py-4">
+		<div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
+			<div class="font-bold text-xl tracking-tight text-emerald-600">ClawGovernor</div>
+			<div class="space-x-8 text-sm font-medium text-gray-600 hidden md:flex">
+				<a href="#features" class="hover:text-emerald-600 transition">Features</a>
+				<a href="#how-it-works" class="hover:text-emerald-600 transition">How it Works</a>
+				<a href="#pricing" class="hover:text-emerald-600 transition">Pricing</a>
+				<a href="https://github.com/clawgovernor/clawgovernor" class="hover:text-emerald-600 transition">GitHub</a>
+			</div>
+			<a href="#pricing" class="bg-emerald-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-emerald-700 transition">Get Started</a>
+		</div>
+	</nav>
+
+	<main>
+		<!-- Hero Section -->
+		<section class="pt-24 pb-32 px-4 bg-gradient-to-b from-emerald-50 to-white">
+			<div class="max-w-4xl mx-auto text-center">
+				<div class="inline-block mb-6 px-4 py-1.5 bg-emerald-100 text-emerald-700 rounded-full text-sm font-medium">
+					Built for OpenClaw teams running internal APIs
+				</div>
+				<h1 class="text-6xl font-extrabold tracking-tight mb-6 bg-gradient-to-r from-gray-900 to-gray-600 bg-clip-text text-transparent">
+					Enterprise Governance for OpenClaw
+				</h1>
+				<p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+					Stop leaking API keys and start auditing agent actions. Generate hardened OpenClaw plugins from any OpenAPI spec with built-in redaction, approval gates, and audit logging.
+				</p>
+				<div class="flex flex-col sm:flex-row gap-4 justify-center">
+					<a href="https://github.com/clawgovernor/clawgovernor" class="bg-gray-900 text-white px-8 py-4 rounded-xl text-lg font-bold hover:bg-black transition flex items-center justify-center">
+						Get Started Free
+						<svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+					</a>
+					<a href="#how-it-works" class="bg-white text-gray-900 border border-gray-200 px-8 py-4 rounded-xl text-lg font-bold hover:bg-gray-50 transition">
+						See How It Works
+					</a>
+				</div>
+				<div class="mt-16 bg-gray-900 rounded-2xl p-6 shadow-2xl inline-block text-left border border-gray-800">
+					<div class="text-gray-500 text-xs font-mono mb-2">$ Generate a governed OpenClaw plugin</div>
+					<code class="text-emerald-400 font-mono text-sm">npx @clawgovernor/cli generate --spec ./api.yaml</code>
+				</div>
+			</div>
+		</section>
+
+		<!-- Trust Bar -->
+		<section class="py-8 border-b border-gray-100 bg-white">
+			<div class="max-w-4xl mx-auto px-4 flex flex-wrap justify-center gap-8 items-center text-sm text-gray-400">
+				<span>Works with any OpenClaw instance</span>
+				<span class="text-gray-200">|</span>
+				<span>OpenAPI 3.x compatible</span>
+				<span class="text-gray-200">|</span>
+				<span>Local-first, no cloud required</span>
+				<span class="text-gray-200">|</span>
+				<span>15 tests passing</span>
+			</div>
+		</section>
+
+		<!-- Problem Statement -->
+		<section class="py-20 px-4 bg-red-50 border-y border-red-100">
+			<div class="max-w-4xl mx-auto text-center">
+				<h2 class="text-3xl font-bold mb-6 text-red-900">OpenClaw has a security problem</h2>
+				<div class="grid md:grid-cols-3 gap-8 text-left">
+					<div class="bg-white p-6 rounded-xl shadow-sm border border-red-100">
+						<div class="text-3xl font-bold text-red-600 mb-2">512</div>
+						<div class="text-gray-600">vulnerabilities found in security audit</div>
+					</div>
+					<div class="bg-white p-6 rounded-xl shadow-sm border border-red-100">
+						<div class="text-3xl font-bold text-red-600 mb-2">12%</div>
+						<div class="text-gray-600">of ClawHub skills are actively malicious</div>
+					</div>
+					<div class="bg-white p-6 rounded-xl shadow-sm border border-red-100">
+						<div class="text-3xl font-bold text-red-600 mb-2">$750</div>
+						<div class="text-gray-600">per month burned by runaway agent API calls</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Features Section -->
+		<section id="features" class="py-24 bg-white px-4">
+			<div class="max-w-6xl mx-auto">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl font-bold mb-4">The missing governance layer for OpenClaw</h2>
+					<p class="text-gray-500 max-w-xl mx-auto">ClawGovernor generates hardened OpenClaw plugins with enterprise-grade policy enforcement built in.</p>
+				</div>
+				<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+					<div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:border-emerald-200 transition">
+						<div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center text-emerald-600 mb-6">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+						</div>
+						<h3 class="text-lg font-bold mb-3">Zero-Trust Secrets</h3>
+						<p class="text-gray-600 text-sm leading-relaxed">API keys injected from environment variables at runtime. Never stored in plugin files or your OpenClaw workspace.</p>
+					</div>
+					<div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:border-emerald-200 transition">
+						<div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 mb-6">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"></path></svg>
+						</div>
+						<h3 class="text-lg font-bold mb-3">Smart Redaction</h3>
+						<p class="text-gray-600 text-sm leading-relaxed">Mask PII (SSNs, emails, credit cards) in API responses using JSONPath rules and regex presets before they reach the LLM.</p>
+					</div>
+					<div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:border-emerald-200 transition">
+						<div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-6">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+						</div>
+						<h3 class="text-lg font-bold mb-3">Approval Gates</h3>
+						<p class="text-gray-600 text-sm leading-relaxed">Mutating operations (POST/PUT/DELETE) blocked by default. Require explicit human approval before destructive actions.</p>
+					</div>
+					<div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:border-emerald-200 transition">
+						<div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 mb-6">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+						</div>
+						<h3 class="text-lg font-bold mb-3">Audit Stream</h3>
+						<p class="text-gray-600 text-sm leading-relaxed">Every tool execution, redaction event, and policy decision logged to structured JSONL with optional SIEM webhook export.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- How it Works Section -->
+		<section id="how-it-works" class="py-24 bg-gray-50 px-4">
+			<div class="max-w-4xl mx-auto">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl font-bold mb-4">From OpenAPI spec to governed plugin in 3 steps</h2>
+				</div>
+				<div class="space-y-12">
+					<div class="flex gap-8 items-start bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+						<div class="w-12 h-12 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold flex-shrink-0 text-lg">1</div>
+						<div>
+							<h4 class="text-xl font-bold mb-2">Generate</h4>
+							<p class="text-gray-600 mb-4">Point our CLI at your OpenAPI 3.x spec. ClawGovernor generates a complete, installable OpenClaw plugin with typed tool definitions, HTTP client, and policy enforcement.</p>
+							<div class="bg-gray-900 rounded-lg p-4">
+								<code class="text-emerald-400 font-mono text-sm">npx @clawgovernor/cli generate --spec ./orders-api.yaml</code>
+							</div>
+						</div>
+					</div>
+					<div class="flex gap-8 items-start bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+						<div class="w-12 h-12 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold flex-shrink-0 text-lg">2</div>
+						<div>
+							<h4 class="text-xl font-bold mb-2">Configure</h4>
+							<p class="text-gray-600 mb-4">Define your governance rules in <code class="bg-gray-100 px-1.5 py-0.5 rounded text-sm">clawgovernor.policy.yaml</code>. Set rate limits, field-level redaction, and approval gates for sensitive operations.</p>
+							<div class="bg-gray-900 rounded-lg p-4 text-sm font-mono text-gray-300">
+								<div><span class="text-emerald-400">version:</span> "1.0"</div>
+								<div><span class="text-emerald-400">policies:</span></div>
+								<div class="pl-4">- <span class="text-emerald-400">operation:</span> "GET:/users/*"</div>
+								<div class="pl-6"><span class="text-emerald-400">redact:</span></div>
+								<div class="pl-8">- <span class="text-emerald-400">jsonPath:</span> "$.ssn"</div>
+								<div class="pl-10"><span class="text-emerald-400">action:</span> remove</div>
+							</div>
+						</div>
+					</div>
+					<div class="flex gap-8 items-start bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+						<div class="w-12 h-12 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold flex-shrink-0 text-lg">3</div>
+						<div>
+							<h4 class="text-xl font-bold mb-2">Deploy</h4>
+							<p class="text-gray-600">Install the plugin into OpenClaw and run with full governance protection. Policy enforcement happens in-process — no external proxy, works offline.</p>
+							<div class="bg-gray-900 rounded-lg p-4 mt-4">
+								<code class="text-emerald-400 font-mono text-sm">openclaw plugins install ./generated-plugin</code>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Pricing Section -->
+		<section id="pricing" class="py-24 bg-gray-900 text-white px-4">
+			<div class="max-w-6xl mx-auto">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl font-bold mb-4">Simple, transparent pricing</h2>
+					<p class="text-gray-400">Start free. Scale to enterprise.</p>
+				</div>
+				<div class="grid md:grid-cols-4 gap-6">
+					<!-- Free -->
+					<div class="p-6 rounded-2xl bg-gray-800 border border-gray-700 flex flex-col">
+						<div class="mb-6">
+							<h3 class="text-lg font-bold mb-1">Free</h3>
+							<p class="text-gray-400 text-sm">Individual use</p>
+							<div class="mt-3 text-3xl font-bold">$0</div>
+						</div>
+						<ul class="space-y-3 mb-6 flex-grow text-gray-300 text-sm">
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> OSS Plugin Generator</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Local Policy Engine</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Basic Redaction</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Community Support</li>
+						</ul>
+						<a href="https://github.com/clawgovernor/clawgovernor" class="w-full py-2.5 text-center bg-white text-gray-900 rounded-lg font-bold text-sm hover:bg-gray-100 transition block">Install Free</a>
+					</div>
+					<!-- Pro -->
+					<div class="p-6 rounded-2xl bg-gray-800 border border-gray-700 flex flex-col">
+						<div class="mb-6">
+							<h3 class="text-lg font-bold mb-1">Pro</h3>
+							<p class="text-gray-400 text-sm">Power users</p>
+							<div class="mt-3 text-3xl font-bold">$29<span class="text-base font-normal opacity-80">/user/mo</span></div>
+						</div>
+						<ul class="space-y-3 mb-6 flex-grow text-gray-300 text-sm">
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Everything in Free</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Advanced Regex Presets</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Secret Injection</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Priority Support</li>
+						</ul>
+						<button class="w-full py-2.5 text-center bg-emerald-600 text-white rounded-lg font-bold text-sm hover:bg-emerald-700 transition">Buy Pro</button>
+					</div>
+					<!-- Team -->
+					<div class="p-6 rounded-2xl bg-emerald-600 border border-emerald-500 flex flex-col relative scale-105">
+						<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-white text-emerald-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Recommended</div>
+						<div class="mb-6 text-white">
+							<h3 class="text-lg font-bold mb-1">Team</h3>
+							<p class="text-emerald-100 text-sm">Shared gateways</p>
+							<div class="mt-3 text-3xl font-bold">$99<span class="text-base font-normal opacity-80">/gateway/mo</span></div>
+						</div>
+						<ul class="space-y-3 mb-6 flex-grow text-white text-sm">
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-emerald-200 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Everything in Pro</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-emerald-200 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Unified Audit Stream</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-emerald-200 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> SIEM / Webhook Export</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-emerald-200 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Team Approval Dashboard</li>
+						</ul>
+						<button class="w-full py-2.5 text-center bg-white text-emerald-700 rounded-lg font-bold text-sm hover:bg-emerald-50 transition shadow-lg">Buy Team</button>
+					</div>
+					<!-- Enterprise -->
+					<div class="p-6 rounded-2xl bg-gray-800 border border-gray-700 flex flex-col">
+						<div class="mb-6 text-white">
+							<h3 class="text-lg font-bold mb-1">Enterprise</h3>
+							<p class="text-gray-400 text-sm">Custom deployment</p>
+							<div class="mt-3 text-3xl font-bold">Custom</div>
+						</div>
+						<ul class="space-y-3 mb-6 flex-grow text-gray-300 text-sm">
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Everything in Team</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> VPC Deployment</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> SSO Integration</li>
+							<li class="flex items-center"><svg class="w-4 h-4 mr-2 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Dedicated SLA</li>
+						</ul>
+						<button class="w-full py-2.5 text-center bg-gray-700 text-white rounded-lg font-bold text-sm hover:bg-gray-600 transition">Contact Sales</button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section class="py-20 px-4 bg-emerald-600 text-white">
+			<div class="max-w-3xl mx-auto text-center">
+				<h2 class="text-3xl font-bold mb-4">Ready to govern your OpenClaw agents?</h2>
+				<p class="text-emerald-100 mb-8 text-lg">Generate your first hardened plugin in under 5 minutes. Free forever for individual use.</p>
+				<div class="bg-gray-900 rounded-2xl p-6 inline-block text-left">
+					<code class="text-emerald-400 font-mono">npx @clawgovernor/cli generate --spec ./your-api.yaml</code>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="py-12 border-t border-gray-100 bg-white">
+			<div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+				<div>&copy; 2026 ClawGovernor. Enterprise governance for OpenClaw.</div>
+				<div class="flex space-x-8 mt-4 md:mt-0">
+					<a href="#" class="hover:text-emerald-600 transition">Terms</a>
+					<a href="#" class="hover:text-emerald-600 transition">Privacy</a>
+					<a href="https://github.com/clawgovernor/clawgovernor" class="hover:text-emerald-600 transition">GitHub</a>
+					<a href="#" class="hover:text-emerald-600 transition">Documentation</a>
+				</div>
+			</div>
+		</footer>
+	</main>
+</Layout>

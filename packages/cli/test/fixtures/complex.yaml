@@ -1,0 +1,72 @@
+openapi: 3.0.3
+info:
+  title: Complex API
+  version: 1.0.0
+paths:
+  /search:
+    get:
+      operationId: search
+      parameters:
+        - name: filter
+          in: query
+          schema:
+            $ref: "#/components/schemas/Filter"
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "#/components/schemas/BaseResponse"
+                  - type: object
+                    properties:
+                      results:
+                        type: array
+                        items:
+                          $ref: "#/components/schemas/Item"
+  /items:
+    post:
+      operationId: createItem
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Item"
+      responses:
+        "201":
+          description: Created
+components:
+  schemas:
+    Filter:
+      type: object
+      properties:
+        type:
+          type: string
+          enum: [typeA, typeB]
+        tags:
+          type: array
+          items:
+            type: string
+    BaseResponse:
+      type: object
+      properties:
+        status:
+          type: string
+        took:
+          type: number
+    Item:
+      type: object
+      allOf:
+        - $ref: "#/components/schemas/Identifiable"
+        - type: object
+          properties:
+            value:
+              type: integer
+    Identifiable:
+      type: object
+      required: [id]
+      properties:
+        id:
+          type: string

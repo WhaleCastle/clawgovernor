@@ -1,0 +1,38 @@
+{
+  "name": "@clawgovernor/cli",
+  "version": "0.1.0-alpha.1",
+  "type": "module",
+  "description": "OpenAPI to OpenClaw plugin generator with API governance",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clawgovernor/clawgovernor",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/clawgovernor/clawgovernor",
+  "keywords": ["openclaw", "openapi", "governance", "policy", "plugin", "api"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "clawgovernor": "dist/index.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@clawgovernor/openclaw-templates": "workspace:*",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
